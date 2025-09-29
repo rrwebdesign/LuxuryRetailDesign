@@ -1,18 +1,18 @@
 export default function ClientShowcase() {
   //todo: remove mock functionality
   const luxuryClients = [
-    'LOUIS VUITTON',
-    'CHRISTIAN DIOR', 
-    'YVES SAINT LAURENT',
-    'GUERLAIN',
-    'GIVENCHY',
-    'BARE MINERALS',
-    'NARS',
-    'MAKE UP FOR EVER',
-    'SHISEIDO',
-    'SELFRIDGES',
-    'HARRODS',
-    'HARVEY NICHOLS'
+    { type: 'logo', src: '/attached_assets/Louis_Vuitton-Logo.wine_1759133579653.png', alt: 'Louis Vuitton', name: 'LOUIS VUITTON' },
+    { type: 'logo', src: '/attached_assets/5bbc0cfbe3ece_1759133562359.jpg', alt: 'Dior', name: 'CHRISTIAN DIOR' },
+    { type: 'logo', src: '/attached_assets/yves-saint-laurent-logo-vector_1759133562359.png', alt: 'Yves Saint Laurent', name: 'YVES SAINT LAURENT' },
+    { type: 'logo', src: '/attached_assets/guerlain-logo-png-transparent_1759133562359.png', alt: 'Guerlain', name: 'GUERLAIN' },
+    { type: 'text', name: 'GIVENCHY' },
+    { type: 'text', name: 'BARE MINERALS' },
+    { type: 'text', name: 'NARS' },
+    { type: 'text', name: 'MAKE UP FOR EVER' },
+    { type: 'text', name: 'SHISEIDO' },
+    { type: 'text', name: 'SELFRIDGES' },
+    { type: 'text', name: 'HARRODS' },
+    { type: 'text', name: 'HARVEY NICHOLS' }
   ];
 
   return (
@@ -33,11 +33,23 @@ export default function ClientShowcase() {
               key={index}
               className="flex items-center justify-center h-16 hover:scale-105 transition-transform duration-300 cursor-pointer group"
               data-testid={`client-logo-${index}`}
-              onClick={() => console.log(`${client} clicked`)}
+              onClick={() => console.log(`${client.name} clicked`)}
             >
-              <span className="font-sans text-sm md:text-base font-light tracking-[0.2em] text-foreground/70 group-hover:text-primary transition-colors duration-300 text-center">
-                {client}
-              </span>
+              {client.type === 'logo' ? (
+                <img 
+                  src={client.src}
+                  alt={client.alt}
+                  className="max-h-12 max-w-full object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-300"
+                  style={{ 
+                    filter: 'brightness(0.7) contrast(1.2)',
+                    mixBlendMode: 'multiply'
+                  }}
+                />
+              ) : (
+                <span className="font-sans text-sm md:text-base font-light tracking-[0.2em] text-foreground/70 group-hover:text-primary transition-colors duration-300 text-center">
+                  {client.name}
+                </span>
+              )}
             </div>
           ))}
         </div>
