@@ -2,7 +2,7 @@ export default function ClientShowcase() {
   //todo: remove mock functionality
   const luxuryClients = [
     { type: 'logo', src: '/attached_assets/Louis_Vuitton-Logo.wine_1759133579653.png', alt: 'Louis Vuitton', name: 'LOUIS VUITTON' },
-    { type: 'logo', src: '/attached_assets/5bbc0cfbe3ece_1759133562359.jpg', alt: 'Dior', name: 'CHRISTIAN DIOR' },
+    { type: 'logo', src: '/attached_assets/Dior_Logo.svg_1759133687224.png', alt: 'Dior', name: 'CHRISTIAN DIOR' },
     { type: 'logo', src: '/attached_assets/yves-saint-laurent-logo-vector_1759133562359.png', alt: 'Yves Saint Laurent', name: 'YVES SAINT LAURENT' },
     { type: 'logo', src: '/attached_assets/guerlain-logo-png-transparent_1759133562359.png', alt: 'Guerlain', name: 'GUERLAIN' },
     { type: 'text', name: 'GIVENCHY' },
@@ -39,7 +39,7 @@ export default function ClientShowcase() {
                 <img 
                   src={client.src}
                   alt={client.alt}
-                  className="max-h-12 max-w-full object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-300"
+                  className="max-h-16 max-w-full object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-300"
                   style={{ 
                     filter: 'brightness(0.7) contrast(1.2)',
                     mixBlendMode: 'multiply'
