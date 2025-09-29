@@ -6,8 +6,12 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-2">
             <div className="flex items-center gap-5 mb-6">
-              <div className="h-11 w-11 bg-white flex items-center justify-center text-black font-serif font-bold text-xl">
-                RH
+              <div className="h-11 w-11 bg-white flex items-center justify-center">
+                <img 
+                  src="/attached_assets/RH Logo_Black on White BG(1)_1759132952595.jpg" 
+                  alt="RETAILHOUSE Logo"
+                  className="h-10 w-10 object-contain"
+                />
               </div>
               <span className="font-sans text-xl font-light tracking-[0.5em]">
                 RETAILHOUSE
