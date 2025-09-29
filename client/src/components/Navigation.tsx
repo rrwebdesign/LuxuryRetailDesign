@@ -40,7 +40,7 @@ export default function Navigation() {
 
           {/* Navigation Menu */}
           <div className="hidden md:flex items-center gap-12">
-            <NavLink href="#about" data-testid="nav-about" isScrolled={isScrolled}>About</NavLink>
+            <NavLink href="/about" data-testid="nav-about" isScrolled={isScrolled}>About</NavLink>
             <NavLink href="/projects" data-testid="nav-projects" isScrolled={isScrolled}>Projects</NavLink>
             <NavLink href="#services" data-testid="nav-services" isScrolled={isScrolled}>Services</NavLink>
             <NavLink href="#clients" data-testid="nav-clients" isScrolled={isScrolled}>Clients</NavLink>
