@@ -39,7 +39,9 @@ export default function ClientShowcase() {
                 <img 
                   src={client.src}
                   alt={client.alt}
-                  className="h-12 w-24 object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-300"
+                  className={`object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-300 ${
+                    client.alt === 'Dior' ? 'h-12 w-24' : 'h-16 w-32'
+                  }`}
                   style={{ 
                     filter: 'brightness(0.7) contrast(1.2)',
                     mixBlendMode: 'multiply'
