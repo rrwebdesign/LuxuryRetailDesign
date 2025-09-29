@@ -50,6 +50,7 @@ export default function Navigation() {
                 isScrolled ? 'text-foreground' : 'text-white border-white hover:bg-white hover:text-black'
               }`}
               data-testid="button-contact"
+              onClick={() => window.location.href = '/contact'}
             >
               Contact
             </Button>
