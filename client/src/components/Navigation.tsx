@@ -21,23 +21,29 @@ export default function Navigation() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center gap-5" data-testid="nav-logo">
-            <div className="h-11 w-11 bg-foreground flex items-center justify-center text-white font-serif font-bold text-xl">
+            <div className={`h-11 w-11 flex items-center justify-center font-serif font-bold text-xl transition-colors duration-300 ${
+              isScrolled ? 'bg-foreground text-white' : 'bg-white text-black'
+            }`}>
               RH
             </div>
-            <span className="font-sans text-xl font-light tracking-[0.5em] text-foreground">
+            <span className={`font-sans text-xl font-light tracking-[0.5em] transition-colors duration-300 ${
+              isScrolled ? 'text-foreground' : 'text-white'
+            }`}>
               RETAILHOUSE
             </span>
           </div>
 
           {/* Navigation Menu */}
           <div className="hidden md:flex items-center gap-12">
-            <NavLink href="#about" data-testid="nav-about">About</NavLink>
-            <NavLink href="#projects" data-testid="nav-projects">Projects</NavLink>
-            <NavLink href="#services" data-testid="nav-services">Services</NavLink>
-            <NavLink href="#clients" data-testid="nav-clients">Clients</NavLink>
+            <NavLink href="#about" data-testid="nav-about" isScrolled={isScrolled}>About</NavLink>
+            <NavLink href="#projects" data-testid="nav-projects" isScrolled={isScrolled}>Projects</NavLink>
+            <NavLink href="#services" data-testid="nav-services" isScrolled={isScrolled}>Services</NavLink>
+            <NavLink href="#clients" data-testid="nav-clients" isScrolled={isScrolled}>Clients</NavLink>
             <Button 
               variant="outline" 
-              className="border-primary text-foreground hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+              className={`border-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 ${
+                isScrolled ? 'text-foreground' : 'text-white border-white hover:bg-white hover:text-black'
+              }`}
               data-testid="button-contact"
             >
               Contact
@@ -64,11 +70,13 @@ export default function Navigation() {
   );
 }
 
-function NavLink({ href, children, ...props }: { href: string; children: React.ReactNode; [key: string]: any }) {
+function NavLink({ href, children, isScrolled, ...props }: { href: string; children: React.ReactNode; isScrolled: boolean; [key: string]: any }) {
   return (
     <a 
       href={href}
-      className="text-sm font-light tracking-widest uppercase text-foreground hover:text-primary transition-colors duration-300 relative group"
+      className={`text-sm font-light tracking-widest uppercase hover:text-primary transition-colors duration-300 relative group ${
+        isScrolled ? 'text-foreground' : 'text-white'
+      }`}
       {...props}
     >
       {children}
