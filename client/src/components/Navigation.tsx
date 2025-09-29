@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
 
 export default function Navigation() {
@@ -20,7 +21,7 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-8 py-5">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="flex items-center gap-5" data-testid="nav-logo">
+          <Link href="/" className="flex items-center gap-5 hover:opacity-80 transition-opacity duration-300" data-testid="nav-logo">
             <div className={`h-11 w-11 flex items-center justify-center transition-all duration-300 ${
               isScrolled ? 'bg-white' : 'bg-white'
             }`}>
@@ -35,7 +36,7 @@ export default function Navigation() {
             }`}>
               RETAILHOUSE
             </span>
-          </div>
+          </Link>
 
           {/* Navigation Menu */}
           <div className="hidden md:flex items-center gap-12">
