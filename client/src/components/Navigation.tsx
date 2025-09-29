@@ -21,10 +21,14 @@ export default function Navigation() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center gap-5" data-testid="nav-logo">
-            <div className={`h-11 w-11 flex items-center justify-center font-serif font-bold text-xl transition-colors duration-300 ${
-              isScrolled ? 'bg-foreground text-white' : 'bg-white text-black'
+            <div className={`h-11 w-11 flex items-center justify-center transition-all duration-300 ${
+              isScrolled ? 'bg-white' : 'bg-white'
             }`}>
-              RH
+              <img 
+                src="/attached_assets/RH Logo_Black on White BG(1)_1759132952595.jpg" 
+                alt="RETAILHOUSE Logo"
+                className="h-10 w-10 object-contain"
+              />
             </div>
             <span className={`font-sans text-xl font-light tracking-[0.5em] transition-colors duration-300 ${
               isScrolled ? 'text-foreground' : 'text-white'
