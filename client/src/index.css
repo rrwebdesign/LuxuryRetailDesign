@@ -4,15 +4,15 @@
 
 /* LIGHT MODE */
 :root {
-  --button-outline: rgba(212, 175, 55, .20);
-  --badge-outline: rgba(212, 175, 55, .10);
+  --button-outline: rgba(192, 154, 18, .20);
+  --badge-outline: rgba(192, 154, 18, .10);
 
   /* Automatic computation of border around primary / danger buttons */
   --opaque-button-border-intensity: -8; /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(212, 175, 55, .05);
-  --elevate-2: rgba(212, 175, 55, .12);
+  --elevate-1: rgba(192, 154, 18, .05);
+  --elevate-2: rgba(192, 154, 18, .12);
 
   --background: 0 0% 100%;
 
@@ -32,7 +32,7 @@
 
   --sidebar-border: 0 0% 93%;
 
-  --sidebar-primary: 51 79% 56%;
+  --sidebar-primary: 43 85% 47%;
 
   --sidebar-primary-foreground: 0 0% 0%;
 
@@ -40,7 +40,7 @@
 
   --sidebar-accent-foreground: 0 0% 0%;
 
-  --sidebar-ring: 51 79% 56%;
+  --sidebar-ring: 43 85% 47%;
 
   --popover: 0 0% 95%;
 
@@ -48,7 +48,7 @@
 
   --popover-border: 0 0% 91%;
 
-  --primary: 51 79% 56%;
+  --primary: 43 85% 47%;
 
   --primary-foreground: 0 0% 0%;
 
@@ -69,8 +69,8 @@
   --destructive-foreground: 0 0% 98%;
 
   --input: 0 0% 80%;
-  --ring: 51 79% 56%;
-  --chart-1: 51 79% 35%;
+  --ring: 43 85% 47%;
+  --chart-1: 43 85% 35%;
   --chart-2: 37 35% 32%;
   --chart-3: 0 0% 25%;
   --chart-4: 210 40% 28%;
@@ -123,14 +123,14 @@
 }
 
 .dark {
-  --button-outline: rgba(212, 175, 55, .20);
-  --badge-outline: rgba(212, 175, 55, .10);
+  --button-outline: rgba(192, 154, 18, .20);
+  --badge-outline: rgba(192, 154, 18, .10);
 
   --opaque-button-border-intensity: 9;  /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(212, 175, 55, .08);
-  --elevate-2: rgba(212, 175, 55, .15);
+  --elevate-1: rgba(192, 154, 18, .08);
+  --elevate-2: rgba(192, 154, 18, .15);
 
   --background: 0 0% 0%;
 
@@ -150,7 +150,7 @@
 
   --sidebar-border: 0 0% 10%;
 
-  --sidebar-primary: 51 79% 56%;
+  --sidebar-primary: 43 85% 47%;
 
   --sidebar-primary-foreground: 0 0% 0%;
 
@@ -158,7 +158,7 @@
 
   --sidebar-accent-foreground: 0 0% 100%;
 
-  --sidebar-ring: 51 79% 56%;
+  --sidebar-ring: 43 85% 47%;
 
   --popover: 0 0% 5%;
 
@@ -166,7 +166,7 @@
 
   --popover-border: 0 0% 12%;
 
-  --primary: 51 79% 56%;
+  --primary: 43 85% 47%;
 
   --primary-foreground: 0 0% 0%;
 
@@ -188,8 +188,8 @@
 
   /* Used as the border around inputs. Dark mode: Should be a border that is light enough to have high contrast when rendered on a --card background. More contrast than standard --border */
   --input: 0 0% 25%;
-  --ring: 51 79% 56%;
-  --chart-1: 51 79% 75%;
+  --ring: 43 85% 47%;
+  --chart-1: 43 85% 75%;
   --chart-2: 37 35% 72%;
   --chart-3: 0 0% 80%;
   --chart-4: 210 40% 78%;

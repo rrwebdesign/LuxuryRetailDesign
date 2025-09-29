@@ -11,7 +11,7 @@
 - Pure White: 0 0% 100% (clean sections, text on dark)
 
 **Luxury Accent Colors:**
-- Gold: 51 79% 56% (primary luxury accent)
+- Gold: 43 85% 47% (primary luxury accent - rich, deep gold)
 - Brass: 37 35% 52% (secondary metallic tone)
 - Chrome: 0 0% 75% (subtle metallic highlights)
 - Light Gray: 0 0% 96% (section backgrounds)
