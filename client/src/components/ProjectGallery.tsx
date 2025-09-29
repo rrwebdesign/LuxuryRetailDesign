@@ -72,9 +72,13 @@ export default function ProjectGallery() {
               onClick={() => console.log(`Project ${project.title} clicked`)}
             >
               {/* Project Image */}
-              <div 
-                className="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                style={{ backgroundImage: `url(${project.image})` }}
+              <img 
+                src={project.image}
+                alt={project.title}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                onLoad={() => console.log(`Image loaded: ${project.image}`)}
+                onError={() => console.log(`Image failed: ${project.image}`)}
+                data-testid={`img-project-${project.id}`}
               />
               
               {/* Overlay */}
