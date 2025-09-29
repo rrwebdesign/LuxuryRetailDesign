@@ -39,7 +39,7 @@ export default function ClientShowcase() {
                 <img 
                   src={client.src}
                   alt={client.alt}
-                  className="max-h-16 max-w-full object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-300"
+                  className="h-12 w-24 object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-300"
                   style={{ 
                     filter: 'brightness(0.7) contrast(1.2)',
                     mixBlendMode: 'multiply'
